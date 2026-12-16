@@ -1,0 +1,37 @@
+l0|Leo|Okay, don't laugh. I'm gonna ask June out tomorrow.|先别笑。我打算明天约 June。
+l1|Leo|Could you ride with Tess? I'd love a few minutes alone with June.|你能坐 Tess 的车吗？我想跟 June 单独待会儿。
+l2|Leo|Thanks. I owe you breakfast.|谢了。欠你顿早饭。
+l3|Leo|Fair enough. I should probably ask her myself.|也对。我还是该自己问她。
+l4|Leo|Just keep this between us, okay?|那先替我保密，行吗？
+l5|Leo|You could've just said no.|你当时直接拒绝我就好了。
+l6|Leo|Thanks for telling me. I mean it.|谢谢你愿意跟我直说。真的。
+l7|Leo|I practiced this whole speech. Wanna hear how bad it was?|我排练了好大一段。想听听有多烂吗？
+l8|Leo|She said yes! Wait, did you put in a good word for me?|她答应让我搭车了！等等，你是不是帮我说好话了？
+l9|Leo|I thought I could trust you with that.|我以为这件事跟你说没关系的。
+l10|Leo|I know. Just give me a minute, okay?|我懂。让我一个人待会儿，好吗？
+l11|Leo|I brought three coffees. That last one's yours.|我带了三杯咖啡。最后那杯是给你的。
+l12|Leo|I can't tell if she likes me. That's why I wanna ask.|我看不出来她喜不喜欢我。所以我才想问。
+j0|June|Wait, so did your dad ever find out?|等下，你爸后来到底知道了吗？
+j1|June|The radio thing. Eighteen people requested his song. All you.|电台点歌那件事。十八个人点了他的歌，全是你。
+j2|June|I saved you the front seat. If you want it.|我给你留了副驾。你想坐的话。
+j3|June|Last time, everyone talked over you. I wanted to hear the ending.|上回大家把你的话打断了。我想听你讲完。
+j4|June|Okay, the back seat's empty. I wanted a minute with you.|好吧，后座是空的。我就是想跟你单独待一会儿。
+j5|June|Good. Five forty. I'll bring coffee.|好。五点四十。我带咖啡。
+j6|June|Sure, Leo. You're on coffee duty.|行啊，Leo。咖啡归你了。
+j7|June|I'll drive alone. See you at the pier.|我一个人开吧。码头见。
+j8|June|I don't wanna be set up. I'll drive alone.|我不想被人撮合。我自己开。
+j9|June|We've got twenty minutes. So, did he know?|还有二十分钟。所以，他知道吗？
+j10|June|How'd you come up with eighteen different names?|你上哪儿凑了十八个不同的名字？
+j11|June|Can I still get the ending over breakfast?|早饭的时候，还能听你把故事讲完吗？
+j12|June|You really did that for him? That's sweet.|你真的为他做了这件事？真好。
+j13|June|So, are you coming with me? It's okay if you're not.|所以，你跟我走吗？不来也没事。
+j14|June|Did he want me to know that?|他想让我知道这事吗？
+j15|June|I put your name on the list back in May. Leo just had your number.|五月我就写下了你的名字。Leo 只是有你电话。
+j16|June|I was hoping you'd ask.|我就等着你开口呢。
+j17|June|You said he never found out. What if we played it for him again?|你说他一直都不知道。要不咱们再给他点一次？
+j18|June|So he knew it was you. Did he ever say thank you?|所以他知道是你。他有没有跟你说过谢谢？
+l13|Leo|June? Mind if I ride with you?|June？我能搭你的车吗？
+t0|Tess|I moved those boxes before dinner. June helped me.|我晚饭前就把箱子搬走了。June 还搭了把手。
+t1|Tess|You two want the radio on?|你俩……要不听会儿广播？
+t2|Tess|Look at Leo. Three coffees for two people.|看 Leo。两个人，他买了三杯咖啡。
+t3|Tess|I'm not gonna tell her. That's his call.|我不会告诉她。让他自己决定吧。

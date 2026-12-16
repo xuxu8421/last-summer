@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>LAST SUMMER · 副驾</title>
+    <style>
+      /* STYLE */
+    </style>
+  </head>
+  <body>
+    <div id="world"></div>
+    <main id="app">
+      <header>
+        <div class="brand">
+          <svg id="sun" viewBox="0 0 36 26" fill="currentColor">
+            <path d="M3 16a15 15 0 0 1 30 0Z" />
+            <path d="M0 18h36v2H0zM5 22h26v1.5H5zM12 25h12v1H12z" />
+          </svg>
+          <div>LAST <i>SUMMER</i></div>
+        </div>
+        <div class="tools">
+          <button id="back" title="退回上一次选择"></button
+          ><button id="cc" title="切换中文字幕">中 / EN</button><button id="vol" title="声音"></button
+          ><button id="reset" title="从头再来"></button>
+        </div>
+      </header>
+      <section class="content" aria-live="polite">
+        <div id="stamp"></div>
+        <div id="setup"></div>
+        <div id="last"></div>
+        <div id="who">
+          <span id="person"></span
+          ><button id="listen" title="重听英文 · R" aria-label="重听英文">
+            <b></b><b></b><b></b><b></b><b></b>
+          </button>
+        </div>
+        <div id="words"></div>
+        <div id="sub"></div>
+      </section>
+      <div id="note" role="status"></div>
+      <div id="choices"></div>
+      <div id="foot" class="foot">
+        <div id="controls">
+          <button id="mic"></button><button id="type"></button><button id="start"></button>
+        </div>
+        <form id="entry" hidden>
+          <input
+            id="text"
+            lang="en"
+            autocomplete="off"
+            maxlength="190"
+            placeholder="用自己的话回答…"
+            aria-label="输入回答"
+          /><button id="send" type="submit">确认意思</button
+          ><button type="button" id="cancel">取消</button>
+        </form>
+        <div id="speaking" hidden>
+          <button id="stop">说完了</button><span id="elapsed"></span><button id="drop">取消</button>
+        </div>
+        <button class="small" id="history"></button>
+      </div>
+    </main>
+    <dialog id="log">
+      <div class="flex"><strong>这一晚</strong><button id="close" class="small">关闭　×</button></div>
+      <div id="journal"></div>
+    </dialog>
+    <script>
+      /* GAME */
+    </script>
+  </body>
+</html>

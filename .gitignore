@@ -1,0 +1,12 @@
+.DS_Store
+dist/
+node_modules/
+__pycache__/
+.env*
+*.log
+*.onnx
+*.dylib
+*.app/
+*.zip
+*.bak
+local/
